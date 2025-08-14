@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>exercise</title>
+  <style>
+    .amit{
+      height: 100px;
+      width: 300px;
+      background-color: rgb(170, 35, 35);
+      border-radius: 20px;
+      border: none;
+      color:white;
+      font-size: 30px;
+    }
+    .double{
+      height: 200px;
+      width: 600px;
+      font-size: 60px;
+      background-color: blue;
+    }
+  </style>
+</head>
+<body>
+<button class="amit">Subscribe</button>
+
+<script>
+let buttonelement = document.querySelector('.amit');
+buttonelement.addEventListener('click', event => {
+  setTimeout(doublesize, 2000);
+});
+
+function doublesize(){
+  let button = document.querySelector('.amit');
+  button.classList.add('double');
+}
+</script>
+</body>
+</html>
